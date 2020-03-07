@@ -1,5 +1,3 @@
-
-### GNU/Linux
 First of all you will need to install few packages using your package manager.
 You will need:
 - nasm
